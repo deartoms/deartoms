@@ -1,6 +1,6 @@
-# Backend & AI Service Developer
+# AI Service & Backend Developer
 
-안녕하세요. 백엔드 개발과 AI 서비스 구현에 관심을 가진 개발자입니다.
+안녕하세요. AI 서비스 구현과 백엔드 개발에 관심을 가진 개발자입니다.
 
 데이터베이스 설계, API 개발, 머신러닝 모델 학습부터
 웹 서비스 연동까지 경험하며 개발 역량을 쌓고 있습니다.
